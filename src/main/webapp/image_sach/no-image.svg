@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+  <rect width="300" height="400" fill="#eef2f6"/>
+  <rect x="24" y="24" width="252" height="352" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M95 145h110v110H95z" fill="#e2e8f0"/>
+  <path d="M110 230l28-35 22 26 16-18 24 27z" fill="#94a3b8"/>
+  <circle cx="130" cy="175" r="10" fill="#94a3b8"/>
+  <text x="150" y="290" font-family="Arial, sans-serif" font-size="16" fill="#64748b" text-anchor="middle">Chưa có ảnh bìa</text>
+</svg>
